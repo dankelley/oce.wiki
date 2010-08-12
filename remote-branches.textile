@@ -8,3 +8,18 @@ git branch -d issue50
 git branch --track issue50 origin/master
 git checkout issue50
 </pre>
+
+Once it works in the branch, do
+<pre>
+git checkout master
+git merge --no-ff issue50
+# test
+git push
+</pre>
+to get it back into master.
+
+Once everything is OK, remove local and remote branches
+<pre>
+git branch -d issue50
+git push origin :heads/issue50
+</pre>
