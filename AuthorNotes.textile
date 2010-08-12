@@ -1,0 +1,12 @@
+*Fix oce issue N*
+
+In the below, replace <tt>N</tt> with the integer number of the issue.  Note that the branch is entirely local, not pushed to github, on the assumption that the fix is done on a single machine.
+
+<pre>
+git branch issueN
+# fix the issue
+git commit -am 'fix http://github.com/dankelley/oce/issues#issue/N'
+git checkout master
+git merge --no-ff issueN
+git push
+</pre>
