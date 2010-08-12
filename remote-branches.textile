@@ -1,0 +1,10 @@
+Fixing an issue, using remote branches so can use more than one computer to do the work:
+
+<pre>
+git checkout -b issue50
+git push origin issue50
+git checkout master
+git branch -d issue50
+git branch --track issue50 origin/master
+git checkout issue50
+</pre>
