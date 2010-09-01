@@ -33,7 +33,7 @@ Be sure to have done ``git push`` on the ``develop`` branch.  Then, check out ma
 
     git checkout master
 
-and then merge ``develop`` into it::
+and then merge ``develop`` into it
 
     git merge develop
 
