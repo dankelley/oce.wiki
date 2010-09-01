@@ -1,3 +1,3 @@
 Instrument support: [[adp]] | [[adv]]
 
-Git notes: [[remote branches]]
+Git notes: [[remote branches]] [[git and 'issues']]
