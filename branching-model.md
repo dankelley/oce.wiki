@@ -1,4 +1,5 @@
-h1. Branch overview
+Branch overview
+============
 
 The branch @master@ should compile and work. The branch @develop@ is used for development, and sub-branches for bug fixes are attached to it.  (The scheme is patterned on the "nvie":http://nvie.com/git-model model.)
 
