@@ -10,4 +10,6 @@ Idea: examine Foreman's Fortran code in some detail, in hopes of clarifying issu
 
 ## Progress
 
-Phases are define in and around line 487 of ``R/tidem.R``.
+1. Phases are defined in and around line 487 of ``R/tidem.R``.
+
+2. An issue has been opened for this: https://github.com/dankelley/oce/issues/170
