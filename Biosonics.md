@@ -1,1 +1,1 @@
-* 2011-11-22: request data format from company
+* 2011-11-22: request data format from company (http://www.biosonicsinc.com/)
