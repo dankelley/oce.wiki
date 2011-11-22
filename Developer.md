@@ -4,7 +4,7 @@ Branch key: ``master`` is a stepping-stone to CRAN releases. ``develop`` is for 
 
 * [[tides]] -- try to make ``tidem()`` more like matlab t-tide and/or Foreman's Fortran code
 
-* [[biosonic]] -- support biosonics echosounder data
+* [[biosonics]] -- support biosonics echosounder data
 
 ## Resources
 
