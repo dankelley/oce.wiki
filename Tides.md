@@ -14,6 +14,12 @@ Idea: examine Foreman's Fortran code in some detail, in hopes of clarifying issu
 
 2. An issue has been opened for this: https://github.com/dankelley/oce/issues/170
 
+3. starting to try using the webtide() methods.  For checking:
+
+matlab/foreman give 
+    Const freq       amp        amperr    phase   phaseerr    snr
+    M2   0.0805114    0.4904    0.035    77.70     4.63    2e+02
+
 ## Matlab results (Tuktoyaktuk example; t_tide_v1)
 
 
