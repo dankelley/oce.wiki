@@ -1,18 +1,6 @@
 ## Problem
 
-``tidem()`` does not use phases as defined in t-tide (matlab) or as in Foreman's Fortran code. 
-
-## Ideas
-
-Idea: use ``tidem()`` code as a jumping-off point, on the assumption that ``webtide`` (a DFO application for tidal prediction) uses the t-tide or Foreman convention.
-
-Idea: examine Foreman's Fortran code in some detail, in hopes of clarifying issues left vague after examination of the t-tide matlab code.
-
-## Progress
-
-1. 2012-02-12: phases now OK, apart from 'inference correction' (thus, OK on MM, MSF, etc. but not M2 etc)
-
-2. An issue has been opened for this: https://github.com/dankelley/oce/issues/170
+``tidem()`` produces slightly different results from those produced by t-tide (matlab) or as in Foreman's Fortran code. (See https://github.com/dankelley/oce/issues/170 for the linked issue.)
 
 ## Matlab results (Tuktoyaktuk example; t_tide_v1)
 
