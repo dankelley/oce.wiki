@@ -1,6 +1,11 @@
-# Problem
+# The problem
 
-``tidem()`` produces slightly different results from those produced by t-tide (matlab) or as in Foreman's Fortran code. (See https://github.com/dankelley/oce/issues/170 for the linked issue.)
+``tidem()`` produces slightly different results from those produced by t-tide (matlab) or as in Foreman's Fortran code. (See https://github.com/dankelley/oce/issues/170 for the linked issue.) **FIXED**
+
+# Resolution
+
+As indicate below, the code now produces identical results (apart from differences in the last digits, probably owing to the rounding algorithm).
+
 
 ## Matlab results (Tuktoyaktuk example; t_tide_v1)
 
