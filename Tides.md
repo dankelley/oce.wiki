@@ -10,11 +10,9 @@ Idea: examine Foreman's Fortran code in some detail, in hopes of clarifying issu
 
 ## Progress
 
-1. Phases are defined in and around line 487 of ``R/tidem.R``.
+1. 2012-02-12: phases now OK, apart from 'inference correction' (thus, OK on MM, MSF, etc. but not M2 etc)
 
 2. An issue has been opened for this: https://github.com/dankelley/oce/issues/170
-
-3. For checks, matlab and foreman give as follows for M2: amp=0.4904 +- 0.035,  phase=77.7 += 4.63.
 
 ## Matlab results (Tuktoyaktuk example; t_tide_v1)
 
