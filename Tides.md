@@ -1,4 +1,4 @@
-## Problem
+# Problem
 
 ``tidem()`` produces slightly different results from those produced by t-tide (matlab) or as in Foreman's Fortran code. (See https://github.com/dankelley/oce/issues/170 for the linked issue.)
 
@@ -77,74 +77,15 @@ NOTE: this test differs from the t_demo, in not requesting inference of certain 
     *3MK7 0.2833149    0.0086    0.004   212.25    29.48      3.7
      M8   0.3220456    0.0030    0.003    42.38    56.79     0.86
     
-
+  
+## ``tidem()`` results
 
 
   
-``tidem()`` results
-
-
-    > library(oce)
-    > data(sealevelTuktoyaktuk)
-    > m <- tidem(sealevelTuktoyaktuk)
-    > summary(m)
-    tidem summary
-    -------------
-    
-    Call:
-    tidem(x = sealevelTuktoyaktuk)
-    
-    Start time:  1975-07-06 01:00:00 UTC 
-    RMS misfit to data:  0.7808454 
-    
-    Fitted model:
-            Freq Amplitude  Phase       p    
-    Z0   0.00000   1.98062   0.00 < 2e-16 ***
-    MM   0.00151   0.21213 263.34  0.0056 ** 
-    MSF  0.00282   0.15606 133.80  0.0070 ** 
-    ALP1 0.03440   0.01412 334.96  0.7421    
-    2Q1  0.03571   0.02258  82.69  0.6791    
-    Q1   0.03722   0.01443  65.74  0.7681    
-    O1   0.03873   0.06942  74.23  0.1050    
-    NO1  0.04027   0.03804 238.14  0.3703    
-    K1   0.04178   0.12764  81.09  0.0767 .  
-    J1   0.04329   0.02340   7.32  0.5844    
-    OO1  0.04483   0.04634 235.75  0.2785    
-    UPS1 0.04634   0.02327  91.73  0.6617    
-    EPS2 0.07618   0.02160 184.60  0.7260    
-    MU2  0.07769   0.04275  83.23  0.4790    
-    N2   0.07900   0.08569  44.52  0.1966    
-    M2   0.08051   0.50072  77.70 7.4e-05 ***
-    L2   0.08202   0.01741  35.21  0.6934    
-    S2   0.08333   0.22000 137.48 3.2e-05 ***
-    ETA2 0.08507   0.00590 246.04  0.8878    
-    MO3  0.11924   0.01376 234.97  0.7517    
-    M3   0.12077   0.01264 261.57  0.8090    
-    MK3  0.12229   0.00476 331.60  0.9353    
-    SK3  0.12511   0.00221 237.67  0.9618    
-    MN4  0.15951   0.00958 256.47  0.8191    
-    M4   0.16102   0.01310 291.79  0.7779    
-    SN4  0.16233   0.00848 270.86  0.8396    
-    MS4  0.16384   0.00105 339.36  0.9802    
-    S4   0.16667   0.00467 299.56  0.9365    
-    2MK5 0.20280   0.00126 310.16  0.9774    
-    2SK5 0.20845   0.00430 104.00  0.9298    
-    2MN6 0.24002   0.00377 271.22  0.9312    
-    M6   0.24153   0.00184 158.87  0.9672    
-    2MS6 0.24436   0.00587 306.12  0.8989    
-    2SM6 0.24718   0.00231 298.91  0.9676    
-    3MK7 0.28331   0.00864 212.25  0.8383    
-    M8   0.32205   0.00330  42.38  0.9364    
-    ---
-    Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1 
-    * Processing Log::
-      * 2012-02-12 14:51:43.415 UTC: ``create 'tidem' object``
-      * 2012-02-12 14:51:43.417 UTC: ``tidem(x = sealevelTuktoyaktuk)``
-    > 
-    > 
-
 
 ## Foreman results
+
+Note that he is doing inference, etc., so the results cannot be compared with the ``tidem()`` results, or the t-tide results that mimic them.
 
     Appendix 7.3 Final Analysis Results Arising from the Input Data of Appendix 7.2
     and the Standard Constituent Data Package of Appendix 7.1.
