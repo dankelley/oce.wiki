@@ -9,3 +9,6 @@ Branch key: ``master`` is a stepping-stone to CRAN releases. ``develop`` is for 
 ## Resources
 
 * Git notes: [[remote branches]] | [[git and 'issues']] | [[remote branches]]
+
+## Projects
+* [[fix up binAverage etc]]
