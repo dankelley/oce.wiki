@@ -8,8 +8,6 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 
 3. I think 656/UHL is going to have to wait for another release. It’s just too hard. Indeed, any issue that is old should not block release. I think age means either the issue is too tough to rush a solution or too uninteresting to demand one in this release.
 
-4. I think #707/landsat needs attention (by you, as I read the comments).
+4. I think #707/landsat needs attention (by you, as I read the comments).I don't have any way to plan the timing of this issue because I don't know whether CR will find that it works, or not. 
 
-5. I don’t think any other issues need 4 stars, which means that I think we can release without doing the others. 
-
-6. I don't have any way to plan the timing of the 707/landsat issue because I don't know whether CR will find that it works, or not. But if 707 gets closed, and if CR can do something on 713 (or we drop it) then we should really be  in a position to release quite soon. I would highly prefer a release of code that has been untouched for a few weeks, by contrast to code that has had a lot of alterations in recent days. I therefore propose a mid-Oct release, if the issues can get cleared up by the last week of Sept.
+5. If 707 gets closed, and if CR can do something on 713 (or we drop it) then we should really be  in a position to release quite soon. I would highly prefer a release of code that has been untouched for a few weeks, by contrast to code that has had a lot of alterations in recent days. I therefore propose a mid-Oct release, if the issues can get cleared up by the last week of Sept.
