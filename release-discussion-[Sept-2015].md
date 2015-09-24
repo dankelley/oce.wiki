@@ -13,3 +13,5 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 5. If 707 gets closed, and if CR can do something on 713 (or we drop it) then we should really be  in a position to release quite soon. I would highly prefer a release of code that has been untouched for a few weeks, by contrast to code that has had a lot of alterations in recent days. I therefore propose a mid-Oct release, if the issues can get cleared up by the last week of Sept.
 
 6. I just notice that ``mapZones`` and ``mapMeridians`` are marked as "deprecated" and the note states removal by end of Sept 2014 (yup a year ago) so these should be deleted.
+
+7. New colormaps -- **CR will contact Kirstin**
