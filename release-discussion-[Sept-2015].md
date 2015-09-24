@@ -16,4 +16,4 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 
 7. New colormaps -- **CR will contact Kirstin**
 
-8. QC flags **DECISION--start with argos**
+8. QC flags **DECISION--start with argo**
