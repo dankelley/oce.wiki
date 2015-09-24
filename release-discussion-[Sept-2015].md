@@ -1,6 +1,6 @@
 This page stores ideas for a release-planning phone meeting between CR and DK, probably to be held in Sept 2015.
 
-# Discussion items
+### DK discussion items
 
 1. We may want to drop some of the 4-star issues, e.g. a new rsk file (unless you have a solution). **CR will do**
 
@@ -16,9 +16,11 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 
 7. New colormaps -- **CR will contact Kirstin**
 
-8. QC flags **DECISION--start with argo**
+## CR Discussion items
 
-9. Rename ``drifter`` class to ``argo`` class.
+1. QC flags **DECISION--start with argo**
 
-10. Decide whether to do this work in a new branch (and, if so, branching off what?) Possibly follow advice at http://nvie.com/posts/a-successful-git-branching-model/ which has pic as below.
+2. Rename ``drifter`` class to ``argo`` class.
+
+3. Decide whether to do this work in a new branch (and, if so, branching off what?) Possibly follow advice at http://nvie.com/posts/a-successful-git-branching-model/ which has pic as below.
 ![](http://nvie.com/img/git-model@2x.png)
