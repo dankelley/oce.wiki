@@ -1,6 +1,6 @@
 This page stores ideas for a release-planning phone meeting between CR and DK, probably to be held in Sept 2015.
 
-### DK discussion items
+**DK discussion items**
 
 1. We may want to drop some of the 4-star issues, e.g. a new rsk file (unless you have a solution). **CR will do**
 
@@ -16,7 +16,7 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 
 7. New colormaps -- **CR will contact Kirstin**
 
-## CR Discussion items
+**CR Discussion items**
 
 1. QC flags **DECISION--start with argo**
 
