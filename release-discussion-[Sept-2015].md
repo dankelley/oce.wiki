@@ -6,7 +6,7 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 
 2. I definitely want some tests of whether oce works (builds and tests) with both the official gsw and the github one. I don’t want to force people to upgrade two packages at once. And I don’t think gsw-R is ready yet. For one thing, gsw-c is still being modified (although not in last 10 days). For another, I am pretty sure gsw-c has new functions that gsw-R should be providing. **DECISION: do not update gsw before oce**
 
-3. I think 656/UHL is going to have to wait for another release. It’s just too hard. Indeed, any issue that is old should not block release. I think age means either the issue is too tough to rush a solution or too uninteresting to demand one in this release.
+3. I think 656/UHL is going to have to wait for another release. It’s just too hard.  **DECISION: do not attempt to fix 656 for upcoming release**
 
 4. I think #707/landsat needs attention (by you, as I read the comments).I don't have any way to plan the timing of this issue because I don't know whether CR will find that it works, or not. **DECISION: postpone a fix to another release**
 
