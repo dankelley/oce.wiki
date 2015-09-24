@@ -1,6 +1,6 @@
 This page stores ideas for a release-planning phone meeting between CR and DK, probably to be held in Sept 2015.
 
-# DK items
+# Discussion items
 
 1. We may want to drop some of the 4-star issues, e.g. a new rsk file (unless you have a solution). **CR will do**
 
@@ -15,3 +15,5 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 6. I just notice that ``mapZones`` and ``mapMeridians`` are marked as "deprecated" and the note states removal by end of Sept 2014 (yup a year ago) so these should be deleted.
 
 7. New colormaps -- **CR will contact Kirstin**
+
+8. QC flags **DECISION--start with argos**
