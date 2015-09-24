@@ -19,3 +19,5 @@ This page stores ideas for a release-planning phone meeting between CR and DK, p
 8. QC flags **DECISION--start with argo**
 
 9. Rename ``drifter`` class to ``argo`` class.
+
+10. Decide whether to do this work in a new branch (and, if so, branching off what?)
