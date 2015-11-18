@@ -1,4 +1,4 @@
-This page is for changes in the RDI format, occasioned by issue 777.
+This page is for changes in the RDI format, occasioned by issue #777.
 
 * Fixed Leader Data format. left: aug10 doc, right: apr14 doc
 
