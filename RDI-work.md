@@ -69,3 +69,5 @@ Browse[12]> P<-1; cbind(buf[ensembleStart[P]+c(0,header$dataOffset)], buf[1+ense
 [11,]   d8   30
 [12,]   00   20
 ```
+
+**STATUS** I think this is working now in the ``rdi`` branch. At least, issue test 777b.R works fine, reproducing the matlab results and also having some sort of navigation info (not checked yet).
