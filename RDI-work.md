@@ -47,7 +47,7 @@ Browse[12]> cbind(buf[1+c(0,header$dataOffset)],buf[2+c(0,header$dataOffset)])
  [8,]   00   05 status profile data
  [9,]   00   06 bottom track data
 [10,]   00   30 binary fixed attitude
-[11,]   d8   30 binary variable attitude
+[11,]   d8   30 binary variable attitude (since d8 is between 0x40 and 0xF0)
 [12,]   00   20 navigation
 ```
 so that looks like this is going to work ... the plan therefore is to work through the file, using the data offsets and IGNORING the old method I had, which skipped based on what I had previously thought were known lengths of data chunks.
