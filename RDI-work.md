@@ -1,2 +1,2 @@
-This page is for changes in the RDI format, occasioned by [issue 777](https://github.com/dankelley/oce/issues/777)
+This page is for changes in handling RDI format, occasioned by [issue 777](https://github.com/dankelley/oce/issues/777)
 * **Fixed Leader Data format** the documented length changes across firmware versions. What a mess. The 2014 doc says this is 50 bytes long (firmware 23.17; doc figure 46, page 145) but Gonzalez' file (firmware 23.19) has 60 bytes. I think the only answer is to ignore the length given in the tables and work with the data-offset information ... *if* I can figure *that* out.
