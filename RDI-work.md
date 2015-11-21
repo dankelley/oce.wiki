@@ -52,4 +52,20 @@ Browse[12]> cbind(buf[1+c(0,header$dataOffset)],buf[2+c(0,header$dataOffset)])
 ```
 so that looks like this is going to work ... the plan therefore is to work through the file, using the data offsets and IGNORING the old method I had, which skipped based on what I had previously thought were known lengths of data chunks.
 
-Hm... we have ``ensembleStart`` as a vector of pointers to the 7F7F flags. So that's what we need already ... I had thought I would need to recode something.
+Hm... we have ``ensembleStart`` as a vector of pointers to the 7F7F flags. So that's what we need already ... I had thought I would need to recode something. Below is a test on profile 1; it works fine with other profiles
+```{r}
+Browse[12]> P<-1; cbind(buf[ensembleStart[P]+c(0,header$dataOffset)], buf[1+ensembleStart[P]+c(0,header$dataOffset)])
+      [,1] [,2]
+ [1,]   7f   7f
+ [2,]   00   00
+ [3,]   80   00
+ [4,]   00   01
+ [5,]   00   02
+ [6,]   00   03
+ [7,]   00   04
+ [8,]   00   05
+ [9,]   00   06
+[10,]   00   30
+[11,]   d8   30
+[12,]   00   20
+```
