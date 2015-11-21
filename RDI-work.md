@@ -52,4 +52,4 @@ Browse[12]> cbind(buf[1+c(0,header$dataOffset)],buf[2+c(0,header$dataOffset)])
 ```
 so that looks like this is going to work ... the plan therefore is to work through the file, using the data offsets and IGNORING the old method I had, which skipped based on what I had previously thought were known lengths of data chunks.
 
-I feel that I have to take a big step and change the C code to identify profiles based on ``header``, as opposed to ``variable leader`` because the doc says the chunks can be in any order. Changing C code is scary though, so I'm going to take a break for a while before starting on this, really quite major, code shift.
+Hm... we have ``ensembleStart`` as a vector of pointers to the 7F7F flags. So that's what we need already ... I had thought I would need to recode something.
