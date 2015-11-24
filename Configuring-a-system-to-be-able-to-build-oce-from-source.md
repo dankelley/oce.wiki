@@ -18,7 +18,7 @@ xcode-select --install
 ```
 but I haven't tested this.
 
-### 1.2. Install Git (if not there, which it should be after XCode)
+### 1.2. Install Git
 
 I think it should be there after an XCode install (do `which git` to see), but if not go to: https://git-scm.com/
 
