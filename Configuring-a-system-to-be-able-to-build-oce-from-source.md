@@ -1,4 +1,3 @@
-# Configuring a system to be able to build oce from source
 
 Configuring R to build source packages differs between operating systems, and sometimes even with an operating system. This page is not meant to be a definitive resource, but describes the oce developers experience with setting up an R development environment on various systems.
 
