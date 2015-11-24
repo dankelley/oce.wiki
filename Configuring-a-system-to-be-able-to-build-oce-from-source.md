@@ -1,0 +1,79 @@
+# Configuring a system to be able to build oce from source
+
+Configuring R to build source packages differs between operating systems, and sometimes even with an operating system. This page is not meant to be a definitive resource, but describes the oce developers experience with setting up an R development environment on various systems.
+
+## 1. OSX
+
+On OSX, it just works, except if you want to set up R to be able to build packages that require source code compilation. Particularly if your package has fortran sources. The instructions below worked for me at one time.
+
+### 1.1. Install XCode (i.e. Apple Developer tools)
+
+Download from the Mac App Store. After downloading and installing, install the Command Line Tools. Once Xcode is installed, the command-line tools can be installed by launching Xcode and following those steps:
+
+Xcode > Preferences... > Downloads > Components
+Install the Command Line Tools package
+
+It may be possible to install *only* the command line tools (without the full XCode download) using the following:
+```bash
+xcode-select --install
+```
+but I haven't tested this.
+
+### 1.2. Install Git (if not there, which it should be after XCode)
+
+I think it should be there after an XCode install (do `which git` to see), but if not go to: https://git-scm.com/
+
+### 1.3. Install Latex
+
+Easiest is to install [MacTex](https://tug.org/mactex/). The MacTex download is quite large (several GBs). I'm sure it's possible to get away with the [BasicTex](https://tug.org/mactex/morepackages.html) installation, but I haven't tracked down what other extra LaTeX packages need to be installed to make building R packages work.
+
+## 1.4. Install Gfortran
+
+This is where things get tricky.
+
+For the "Snow Leopard build of R" (see https://cran.rstudio.com/bin/macosx/), gfortran-4.2.3 is required and a binary installation package can be obtained from the [R for Mac OSX tools](https://cran.rstudio.com/bin/macosx/tools/) page.
+
+For the "Mavericks" version of R, gfortran-4.8.2 is required. Unfortunately there currently is not a nice pre-compiled installer available for it, and the first place to look (for a "new" OSX system) is
+
+[http://r.research.att.com/libs/](http://r.research.att.com/libs/)
+
+To install the gfortran binaries do:
+```bash
+curl -O http://r.research.att.com/libs/gfortran-4.8.2-darwin13.tar.bz2
+sudo tar fvxz gfortran-4.8.2-darwin13.tar.bz2 -C /
+```
+
+However, for "older" processors, the above version of gfortran might not work, producing errors like:
+```
+gfortran-4.8   -fPIC  -g -O2  -c magdec.f -o magdec.o
+gfortran-4.8: warning: couldn’t understand kern.osversion ‘14.5.0
+f951: internal compiler error: Illegal instruction: 4
+      
+f951: internal compiler error: Abort trap: 6
+gfortran-4.8: internal compiler error: Abort trap: 6 (program f951)
+```
+
+One option that has worked for me in the past is to install the "Mavericks" version of gfortran-4.8.2 from https://gcc.gnu.org/wiki/GFortranBinaries#MacOS, but only after uninstalling any other gfortran binaries (perhaps using the `gfortran-uninstall` script in `/usr/local/bin/`. Then symlink `/usr/local/bin/gfortran-4.8` to `/usr/local/bin/gfortran`:
+```
+sudo ln -s /usr/local/bin/gfortran /usr/local/bin/gfortran-4.8
+```
+
+For at least one very old system I tried this on (a 13-inch Aluminum Late 2008 Macbook -- i.e. the oldest system that can actually run Mavericks/Yosemite/ElCapitan) the GNU gfortran binary did not work, as I still got errors like:
+```
+gfortran-4.8: warning: couldn’t understand kern.osversion ‘14.5.0
+...
+ld: library not found for -lgfortran
+
+The only solution I found for that system was to install R (and all the associated tools) using [Homebrew](http://brew.sh/), which I do not recommend in general.
+
+### 1.5 Install XQuartz
+
+http://www.xquartz.org/
+
+## 2. Windows
+
+Install R in the normal way, and then install [Rtools](https://cran.rstudio.com/bin/windows/Rtools/). Done.
+
+## 3. Linux
+
+Configuring a Linux R installation for building oce from source should be trivial, since no R packages are provided in binary form for Linux distributions. I'll put some more instructions here once I find them, but this is lower priority.
