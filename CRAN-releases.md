@@ -1,0 +1,1 @@
+**RELEASE SCHEDULE.** A CRAN submission of 0.9-18 is planned for late 2015 or early 2016.
