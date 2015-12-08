@@ -1,3 +1,6 @@
+* [[user comments are especially invited]]
+* [[how changing URLs are handled]]
+
 A good way for users to help in `oce` development is to comment upon deficiencies found in the documentation for its functions. Although the R packaging system ensures that documentation and code match reasonably well (e.g. packages will not build if the arguments to functions are stated differently in code and documentation), there are several ways for documentation to be weak. Sometimes, it's a matter of rushed writing. Other times, a function changes and the documentation is changed locally, without the developer reading the whole function description to see if it still makes sense.
 
 When a user is considering whether to report an issue with documentation, the best guide may be to ask whether clarifying the documentation would likely help *another* user. If so, please be generous and suggest changes.
