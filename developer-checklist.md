@@ -7,4 +7,4 @@ The point of this page is to help developers keep track of work assignments that
 
 **DK completed checklist**
 
-* `oceMagic()`: decide whether to recognize met files (20151215 [issue 799](https://github.com/dankelley/oce/issues/799)). (Decision: do it.)
+* `oceMagic()`: recognize met files (20151215 [issue 799](https://github.com/dankelley/oce/issues/799)).
