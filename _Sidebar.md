@@ -1,1 +1,2 @@
-Test sidebar.
+**Quick links**
+* [[developer checklist]]
