@@ -1,1 +1,2 @@
-**RELEASE SCHEDULE.** A CRAN submission of 0.9-18 is planned for late 2015 or early 2016; see [[release planned for early 2016]]
+**RELEASE SCHEDULE.** 
+* Version 0.9-18 CRAN [[release planned for early 2016]]
