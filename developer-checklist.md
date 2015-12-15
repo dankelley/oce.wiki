@@ -1,1 +1,2 @@
 * [ ] `as.ctd()` add `units` arg, remove e.g. `temperatureUnit` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
+* [ ] `as.ctd()` add `flags` arg, remove e.g. `temperatureFlag` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
