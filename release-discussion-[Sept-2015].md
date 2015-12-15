@@ -1,4 +1,4 @@
-This page stores ideas for a release-planning phone meeting between CR and DK, probably to be held in Sept 2015.
+This page stores ideas for a release-planning phone meeting between CR and DK, probably to be held in early 2016.
 
 **DK discussion items**
 
