@@ -75,7 +75,17 @@ http://www.xquartz.org/
 
 ## 3. Linux
 
-Configuring a Linux R installation for building oce from source should be trivial, since no R packages are provided in binary form for Linux distributions. The following instructions apply to installation of the latest version of R (3.2.3 as of the writing of this page) on a fresh installation of Linux Mint 17.2 (equivalent to Ubuntu 14:04 Trusty Tahr). These instructions are based on instructions found [here](https://cran.r-project.org/bin/linux/ubuntu/README).
+### 3.1 Easy installation
+
+Just run 
+
+    sudo apt-get install r-base
+
+at a command prompt. This will install the version currently in the Ubuntu package repository, which will likely be at least one version older than the most recent.
+
+### 3.2 Most recent version
+
+The following instructions apply to installation of the latest version of R (3.2.3 as of the writing of this page) on a fresh installation of Linux Mint 17.2 (equivalent to Ubuntu 14:04 Trusty Tahr). These instructions are based on instructions found [here](https://cran.r-project.org/bin/linux/ubuntu/README).
 
 Edit the `/etc/apt/sources.list` file to add an entry like:
 
@@ -95,3 +105,17 @@ To install the complete R system, use
 Users who need to compile R packages from source [e.g. package maintainers, or anyone installing packages with install.packages()] should also install the r-base-dev package:
 
     sudo apt-get install r-base-dev
+
+### Other tools (git, RStudio, etc)
+
+To install git, do
+
+    sudo apt-get install git
+
+To install RStudio, download the latest package file from 
+
+https://www.rstudio.com/products/rstudio/download/
+
+and install by running, e.g.
+
+    sudo dpkg -i rstudio-0.99.489-amd64.deb
