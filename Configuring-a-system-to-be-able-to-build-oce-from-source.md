@@ -112,6 +112,9 @@ To install packages that have vignettes, a LaTeX distribution will be required. 
 
    sudo apt-get install texlive
 
+along with all the LaTeX package dependencies that might be required (grrr). *Or* build packages without vignettes, by doing
+
+    R CMD build --no-build-vignettes oce 
 
 To install texinfo, do
 
