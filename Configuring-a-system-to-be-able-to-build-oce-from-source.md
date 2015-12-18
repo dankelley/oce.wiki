@@ -119,3 +119,5 @@ https://www.rstudio.com/products/rstudio/download/
 and install by running, e.g.
 
     sudo dpkg -i rstudio-0.99.489-amd64.deb
+
+or by clicking the package file to open the GUI-based installer.
