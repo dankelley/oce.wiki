@@ -106,7 +106,16 @@ Users who need to compile R packages from source [e.g. package maintainers, or a
 
     sudo apt-get install r-base-dev
 
-### Other tools (git, RStudio, etc)
+### Other tools (texinfo, git, RStudio, etc)
+
+To install packages that have vignettes, a LaTeX distribution will be required. Either install TexLive with
+
+   sudo apt-get install texlive
+
+
+To install texinfo, do
+
+    sudo apt-get install texinfo
 
 To install git, do
 
