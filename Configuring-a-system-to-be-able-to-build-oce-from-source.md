@@ -1,11 +1,15 @@
 
 Configuring R to build source packages differs between operating systems, and sometimes even with an operating system. This page is not meant to be a definitive resource, but describes the oce developers experience with setting up an R development environment on various systems.
 
-## 1. OSX
+## 1. Windows
+
+Install R in the normal way, and then install [Rtools](https://cran.rstudio.com/bin/windows/Rtools/). Done.
+
+## 2. OSX
 
 On OSX, it "just works", to use the Apple phrase ... except if you want to set up R to be able to build packages that require source code compilation, particularly if your package has fortran sources. The instructions below worked for me at one time.
 
-### 1.1. Install XCode (i.e. Apple Developer tools)
+### 2.1. Install XCode (i.e. Apple Developer tools)
 
 Download `XCode` from the Mac App Store. After downloading and installing, install the `Command Line Tools`. Once Xcode is installed, the command-line tools can be installed by launching Xcode and following those steps:
 
@@ -18,15 +22,15 @@ xcode-select --install
 ```
 but I haven't tested this.
 
-### 1.2. Install Git
+### 2.2. Install Git
 
 I think it should be there after an `XCode` install (do `which git` to see), but if not go to: https://git-scm.com/
 
-### 1.3. Install Latex
+### 2.3. Install Latex
 
 Easiest is to install [MacTex](https://tug.org/mactex/). The `MacTex` download is quite large (several GBs). I'm sure it's possible to get away with the [BasicTex](https://tug.org/mactex/morepackages.html) installation, but I haven't tracked down what other extra LaTeX packages need to be installed to make building R packages work.
 
-## 1.4. Install Gfortran
+### 2.4. Install Gfortran
 
 This is where things get tricky.
 
@@ -65,13 +69,9 @@ ld: library not found for -lgfortran
 ```
 The only solution I found for that system was to install R (and all the associated tools) using [Homebrew](http://brew.sh/), which I do not recommend in general, because both I and Dan Kelley have had problems with Homebrew (and similar packaging systems for osx).
 
-### 1.5 Install XQuartz
+### 2.5 Install XQuartz
 
 http://www.xquartz.org/
-
-## 2. Windows
-
-Install R in the normal way, and then install [Rtools](https://cran.rstudio.com/bin/windows/Rtools/). Done.
 
 ## 3. Linux
 
