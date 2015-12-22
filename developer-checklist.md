@@ -2,10 +2,12 @@ The point of this page is to help developers keep track of work assignments that
 
 **DK planned tasks**
 
-* `as.ctd()` add `units` arg, remove e.g. `temperatureUnit` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
-* `as.ctd()` add `flags` arg, remove e.g. `temperatureFlag` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
+* decide whether *all* oce objects should have `metadata$units` (20151221 I'm leaning towards 'yes' because I think essentially all data have units ... or are dimensionless)
+* decide whether *all* oce objects should have `metadata$flags` (20151221 I don't think so, since this is likely to be relevant only to a subset of objects. For example, coastline data don't need flags, probably.)
 
 **DK completed tasks**
 
+* `as.ctd()` add `units` arg, remove e.g. `temperatureUnit` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
+* `as.ctd()` add `flags` arg, remove e.g. `temperatureFlag` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
 * add a function to guess column names, and use this in `read.met()` (20151215 [issue #796](https://github.com/dankelley/oce/issues/796))
 * `oceMagic()`: recognize met files (20151215 [issue 799](https://github.com/dankelley/oce/issues/799)).
