@@ -5,7 +5,7 @@ The point of this page is to help developers keep track of work assignments that
 * decide whether *all* oce objects should have `metadata$flags` (20151221 I don't think so, since this is likely to be relevant only to a subset of objects. For example, coastline data don't need flags, probably.)
 
 **DK completed tasks**
-* base-level `oce` objects now have `metadata$units` (20151221)
+* base-level `oce` objects now have `metadata$units` (20151222)
 * `as.ctd()` add `units` arg, remove e.g. `temperatureUnit` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
 * `as.ctd()` add `flags` arg, remove e.g. `temperatureFlag` arg (20151211 [issue #794](https://github.com/dankelley/oce/issues/794))
 * add a function to guess column names, and use this in `read.met()` (20151215 [issue #796](https://github.com/dankelley/oce/issues/796))
