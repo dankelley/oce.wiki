@@ -3,6 +3,10 @@ The point of this page is to help developers keep track of work assignments that
 **DK planned tasks**
 
 * decide whether *all* oce objects should have `metadata$flags` (20151221 I don't think so, since this is likely to be relevant only to a subset of objects. For example, coastline data don't need flags, probably.)
+* make `summary` understand units
+  * [ ] ctd
+  * [ ] coastline
+  * [ ] argo
 
 **DK completed tasks**
 * base-level `oce` objects now have `metadata$units` (20151222 done in the `units` branch, which has *extensive* code changes and will not be merged into `develop` until it has been used by DK for several days)
