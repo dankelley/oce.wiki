@@ -3,24 +3,7 @@ The point of this page is to help developers keep track of work assignments that
 **DK planned tasks**
 
 * decide whether *all* oce objects should have `metadata$flags` (20151221 I don't think so, since this is likely to be relevant only to a subset of objects. For example, coastline data don't need flags, probably.)
-* make `summary` understand units:
-  * [ ] adv
-  * [ ] adp
-  * [ ] bremen
-  * [ ] cm
-  * [ ] echosounder
-  * [ ] gps
-  * [ ] ladp
-  * [ ] landsat
-  * [ ] lisst
-  * [ ] lobo
-  * [ ] met
-  * [ ] odf
-  * [ ] sealevel
-  * [ ] section
-  * [ ] tidem
-  * [ ] topo
-  * [ ] windrose
+* make `summary` understand units: adv adp bremen cm echosounder gps ladp landsat lisst lobo met odf sealevel section tidem topo windrose
 
 **DK completed tasks**
 * these object summaries now handle units: coastline, argo, ctd, rsk
