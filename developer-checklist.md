@@ -5,9 +5,6 @@ wiki page prevents such work items from falling below the radar.
 
 **DK planned tasks**
 
-* use `callNextMethod()` to simplify the `"[["` functions in: , `gps.R`, `ladp.R`, `landsat.R`, `sealevel.R`, `section.R`, `tidem.R`, `topo.R`, `windrose.R`
-
-
 
 * decide whether *all* oce objects should have `metadata$flags` (20151221 I
   don't think so, since this is likely to be relevant only to a subset of
@@ -17,8 +14,7 @@ objects. For example, coastline data don't need flags, probably.)
 
 **DK completed tasks**
 
-* use `callNextMethod()` to simplify the `"[["` functions in: `adp.R`, `adv.R`, `ctd.R`, `echosounder.R` (20160102)
-
+* use `callNextMethod()` to simplify the `"[["` function in: `adp.R`, `adv.R`, `ctd.R`, `echosounder.R`, `gps.R`, `ladp.R`, `sealevel.R`, `tidem.R`, `topo.R` and `windrose.R` (20160102)
 
 * merge `units` into `develop` (20160102)
 
