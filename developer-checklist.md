@@ -5,7 +5,7 @@ wiki page prevents such work items from falling below the radar.
 
 **DK planned tasks**
 
-* use `callNextMethod()` to simplify the `"[["` functions in: `echosounder.R`, `gps.R`, `ladp.R`, `landsat.R`, `sealevel.R`, `section.R`, `tidem.R`, `topo.R`, `windrose.R`
+* use `callNextMethod()` to simplify the `"[["` functions in: , `gps.R`, `ladp.R`, `landsat.R`, `sealevel.R`, `section.R`, `tidem.R`, `topo.R`, `windrose.R`
 
 
 
@@ -17,7 +17,7 @@ objects. For example, coastline data don't need flags, probably.)
 
 **DK completed tasks**
 
-* use `callNextMethod()` to simplify the `"[["` functions in: `adp.R`, `adv.R`, `ctd.R` (20160102)
+* use `callNextMethod()` to simplify the `"[["` functions in: `adp.R`, `adv.R`, `ctd.R`, `echosounder.R` (20160102)
 
 
 * merge `units` into `develop` (20160102)
