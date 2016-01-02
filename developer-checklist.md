@@ -18,7 +18,7 @@ objects. For example, coastline data don't need flags, probably.)
 * make `summary` use `callNextMethod()`, yielding display of units and improved
   DRY status: `adp`, `adv`, `argo`, `bremen`, `cm`, `coastline`, `ctd`,
 `echosounder`, `gps`, `ladp`, `landsat`, `lisst`, `lobo`, `met`, `odf`, `rsk`,
-`sealevel`, `section`, `tidem`, topo`, `windrose` (20151229)
+`sealevel`, `section`, `tidem`, `topo`, `windrose` (20151229)
 
 * base-level `oce` objects now have `metadata$units` (20151222 done in the
   `units` branch, which has *extensive* code changes and will not be merged
