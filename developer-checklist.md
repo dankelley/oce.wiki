@@ -9,10 +9,12 @@ wiki page prevents such work items from falling below the radar.
   don't think so, since this is likely to be relevant only to a subset of
 objects. For example, coastline data don't need flags, probably.)
 
-* merge `units` into `develop`
 
 
 **DK completed tasks**
+
+* merge `units` into `develop` (20160102)
+
 * ensure there are no remnant e.g. `temperatureUnit` arguments (20160101)
 
 * make `summary` use `callNextMethod()`, yielding display of units and improved
