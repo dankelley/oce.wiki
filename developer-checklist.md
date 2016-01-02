@@ -9,9 +9,9 @@ wiki page prevents such work items from falling below the radar.
   don't think so, since this is likely to be relevant only to a subset of
 objects. For example, coastline data don't need flags, probably.)
 
-* ensure there are no remnant e.g. `temperatureUnit` arguments
 
 **DK completed tasks**
+* ensure there are no remnant e.g. `temperatureUnit` arguments (20160101)
 
 * make `summary` use `callNextMethod()`, yielding display of units and improved
   DRY status: `adp`, `adv`, `argo`, `bremen`, `cm`, `coastline`, `ctd`,
