@@ -45,7 +45,7 @@ For the "Mavericks" version of R, `gfortran-4.8.2` is required. Unfortunately th
 To install the gfortran binaries do:
 ```bash
 curl -O http://r.research.att.com/libs/gfortran-4.8.2-darwin13.tar.bz2
-sudo tar fvxj gfortran-4.8.2-darwin13.tar.bz2 -C /
+sudo tar fvxz gfortran-4.8.2-darwin13.tar.bz2 -C /
 ```
 
 #### 2.4.2 Mavericks R and gfortran-4.8.2 for core2 duo processors
