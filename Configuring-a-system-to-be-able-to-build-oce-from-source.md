@@ -36,6 +36,8 @@ This is where things get tricky.
 
 For the "Snow Leopard build of R" (see https://cran.rstudio.com/bin/macosx/), `gfortran-4.2.3` is required. A binary installation package providing this is available at the [R for Mac OSX tools](https://cran.rstudio.com/bin/macosx/tools/) page.
 
+#### 2.4.1 Mavericks R and gfortran-4.8.2
+
 For the "Mavericks" version of R, `gfortran-4.8.2` is required. Unfortunately there currently is not a nice pre-compiled installer available for it, and the first place to look (for a "new" OSX system) is
 
 [http://r.research.att.com/libs/](http://r.research.att.com/libs/)
@@ -45,6 +47,8 @@ To install the gfortran binaries do:
 curl -O http://r.research.att.com/libs/gfortran-4.8.2-darwin13.tar.bz2
 sudo tar fvxz gfortran-4.8.2-darwin13.tar.bz2 -C /
 ```
+
+#### 2.4.2 Mavericks R and gfortran-4.8.2 for core2 duo processors
 
 However, for "older" processors, the above version of gfortran might not work, producing errors like:
 ```
@@ -56,12 +60,16 @@ f951: internal compiler error: Abort trap: 6
 gfortran-4.8: internal compiler error: Abort trap: 6 (program f951)
 ```
 
-One option that has worked for me in the past is to install the "Mavericks" version of `gfortran-4.8.2` from https://gcc.gnu.org/wiki/GFortranBinaries#MacOS, but only after uninstalling any other gfortran binaries (perhaps using the `gfortran-uninstall` script in `/usr/local/bin/`. Then symlink `/usr/local/bin/gfortran-4.8` to `/usr/local/bin/gfortran`:
+One option that has worked for me in the past is to install the "Mavericks" version of `gfortran-4.8.2` from 
+
+https://gcc.gnu.org/wiki/GFortranBinaries#MacOS
+
+but only after uninstalling any other gfortran binaries (perhaps using the `gfortran-uninstall` script in `/usr/local/bin/`. Then symlink `/usr/local/bin/gfortran-4.8` to `/usr/local/bin/gfortran`:
 ```
 sudo ln -s /usr/local/bin/gfortran /usr/local/bin/gfortran-4.8
 ```
 
-For at least one very old system on which I tried thi (a 13-inch Aluminum Late 2008 Macbook -- i.e. the oldest system that can actually run Mavericks/Yosemite/ElCapitan) the GNU gfortran binary did not work, as I still got errors like:
+For at least one very old system on which I tried this (a 13-inch Aluminum Late 2008 Macbook -- i.e. the oldest system that can actually run Mavericks/Yosemite/ElCapitan) the GNU gfortran binary did not work, as I still got errors like:
 ```
 gfortran-4.8: warning: couldn’t understand kern.osversion ‘14.5.0
 ...
