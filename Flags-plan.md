@@ -1,4 +1,5 @@
 SOON
+
 1. misc.R line 38 drop Qc
 2. action should be a list
 3. how to call super/sub function for standard things
