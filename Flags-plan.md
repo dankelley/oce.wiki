@@ -5,6 +5,10 @@ SOON (DK)
 3. how to call super/sub function for standard things
 4. merge kelley into develop
 
+SOON (CR)
+
+5. Convert Argo flag to numeric
+
 LATER (DK and CR)
 
 5. then dk and cr make branches from develop called flag_ctd and flag_argo and test for comfortability of the interface
