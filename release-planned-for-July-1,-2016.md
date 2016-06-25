@@ -1,4 +1,4 @@
-This page stores ideas for a release-planning phone meeting between CR and DK, probably to be held in early 2016.
+This page stores ideas for a release-planning phone meeting between CR and DK, initially planned for early 2016, but moved to July 1, 2016, because of a high potential of solidifying some very useful new features (e.g. units and flags).
 
 **DK discussion items**
 
