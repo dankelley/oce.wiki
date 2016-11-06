@@ -2,4 +2,4 @@ On 2016-11-06, I set up `oce` to get code-coverage tests. This was quite simple,
 
 Progress:
 * `access.r``
-  * 28.33% at commit 6c6815451c94b9d9458c87469a3ca76c2d7e4b44
+  * 28.33% at commit [6c68](https://codecov.io/gh/dankelley/oce/src/6c6815451c94b9d9458c87469a3ca76c2d7e4b44/R/accessors.R)
