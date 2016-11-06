@@ -1,6 +1,6 @@
 On 2016-11-06, I set up `oce` to get code-coverage tests. This was quite simple, involving just a few changes to the `.travis.yml` file, namely adding `covr` to `r_packages` and adding a new `after_success` item with a single entry that does the code coverage test. So now, when a `git push` is done, and after `travisCI` verifies that it builds and tests ok, a code-coverage scan is done. The results of that scan are shown in the [codecov icon on the main oce webpage](https://github.com/dankelley/oce). 
 
-Progress:
+Progress (with more recent commits put below less recent ones):
 * `allClass.R`
   * 81.91% at commit [a880](https://codecov.io/gh/dankelley/oce/src/a880e7a9d526dfd5aee9bdc2480211bb8e2e6fb8/R/AllClass.R)
   * 85.32% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/AllClass.R)
