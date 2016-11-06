@@ -9,4 +9,4 @@ Progress (with more recent commits put below less recent ones):
   * 94.73% at commit [a880](https://codecov.io/gh/dankelley/oce/src/a880e7a9d526dfd5aee9bdc2480211bb8e2e6fb8/R/accessors.R)
   * 92.98% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/accessors.R)
 * `oce.R`
-  * 27.89% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/oce.R); total 24.91%
+  * 27.89% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/oce.R); total project at this commit: 24.91%
