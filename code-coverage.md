@@ -5,3 +5,4 @@ However, the travisCI builds are *really* slow (usually 25 minutes) and so deali
 Below are some things I've tried (in RStudio):
 * add `-ftest-coverage` to the R build options
 * add `-fprofile-arcs` to the R build options
+* try both of the above, after `brew install gcovr` and also after `brew uninstall gcovr`
