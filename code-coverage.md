@@ -7,7 +7,7 @@ In terms of developers' time, it does not make sense to strive for 100% coverage
   * 85.32% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/AllClass.R)
 * `accessors.R`
   * 28.33% at commit [6c68](https://codecov.io/gh/dankelley/oce/src/6c6815451c94b9d9458c87469a3ca76c2d7e4b44/R/accessors.R)
-  * 94.73% at commit [a880](https://codecov.io/gh/dankelley/oce/src/a880e7a9d526dfd5aee9bdc2480211bb8e2e6fb8/R/accessors.R); total project at this commit: 24.80
+  * 94.73% at commit [a880](https://codecov.io/gh/dankelley/oce/src/a880e7a9d526dfd5aee9bdc2480211bb8e2e6fb8/R/accessors.R); total project at this commit: 24.88
   * 92.98% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/accessors.R)
 * `oce.R`
   * 27.89% at commit [3665](https://codecov.io/gh/dankelley/oce/src/3665825fd6ace6fd8a198952afb84ab8409ceaae/R/oce.R); total project at this commit: 24.91%
