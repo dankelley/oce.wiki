@@ -1,6 +1,23 @@
 On 2016-11-06, I set up `oce` to get code-coverage tests. This was quite simple, involving just a few changes to the `.travis.yml` file, namely adding `covr` to `r_packages` and adding a new `after_success` item with a single entry that does the code coverage test. So now, when a `git push` is done, and after `travisCI` verifies that it builds and tests ok, a code-coverage scan is done. The results of that scan are shown in the [codecov icon on the main oce webpage](https://github.com/dankelley/oce).
 
-In terms of developers' time, it does not make sense to strive for 100% coverage, but it *does* make sense to try for high scores for base-level functions. Accordingly, I've spent a bit of time on a few .R functions, as test cases.  Below, I've put some notes on the progress, with more recent commits put below less recent ones.
+In terms of developers' time, it does not make sense to strive for 100% coverage, but it *does* make sense to try for high scores for base-level functions. Accordingly, I've spent a bit of time on a few .R functions, as test cases.  
+
+Local tests
+-----------
+
+Use
+```R
+library(covr)
+options(covr.flags=c(CFLAGS="--coverage", CXXFLAGS="--coverage", LDFLAGS="--coverage"))
+package_coverage(quiet=FALSE,type="all")
+```
+to run the tests.
+
+
+Tests with codecov website
+--------------------------
+
+Below, I've put some notes on the progress (NOTE: but only with the default `type="tests"` ... my local tests are showing overa, with more recent commits put below less recent ones.
 
 * `allClass.R`
   * 81.91% at commit [a880](https://codecov.io/gh/dankelley/oce/src/a880e7a9d526dfd5aee9bdc2480211bb8e2e6fb8/R/AllClass.R); total project at this commit: 24.88%
