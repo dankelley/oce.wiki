@@ -11,13 +11,15 @@ library(covr)
 options(covr.flags=c(CFLAGS="--coverage", CXXFLAGS="--coverage", LDFLAGS="--coverage"))
 package_coverage(quiet=FALSE,type="all")
 ```
-to run the tests.
+to run the tests. Some progress (total package):
+
+* 2016-11-07 01d335ceb1d370e0ed773212c5d1ef7b7f35dfa1 42.43%
 
 
 Tests with codecov website
 --------------------------
 
-Below, I've put some notes on the progress (NOTE: but only with the default `type="tests"` ... my local tests are showing overa, with more recent commits put below less recent ones.
+Below, I've put some notes on the progress (NOTE: but only with the default `type="tests"`) with more recent commits put below less recent ones.
 
 * `allClass.R`
   * 81.91% at commit [a880](https://codecov.io/gh/dankelley/oce/src/a880e7a9d526dfd5aee9bdc2480211bb8e2e6fb8/R/AllClass.R); total project at this commit: 24.88%
