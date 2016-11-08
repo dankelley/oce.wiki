@@ -13,7 +13,7 @@ package_coverage(quiet=FALSE,type="all")
 ```
 to run the tests. Some progress (total package):
 
-* 2016-11-07 42.43% (commit:01d335ceb1d370e0ed773212c5d1ef7b7f35dfa1)
+* 2016-11-07 42.43% (commit [01d335](https://github.com/dankelley/oce/commit/01d335ceb1d370e0ed773212c5d1ef7b7f35dfa1))
 
 
 Tests with codecov website
