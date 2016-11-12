@@ -5,6 +5,7 @@ History
 -------
 (Note that some of these tests are done locally, because the codecov setup relies on travisCI working and the latter is unreliable. For example, on Sat Nov 12, travisCI had problems with keyservers, so the builds were failing before getting anywhere close to oce itself.)
 
+* 52.92% Sat Nov 12 15:46:31 2016 -0400 (commit ac8f090)
 * 50.72% Sat Nov 12 11:36:33 2016 -0400 (commit a2ba9fa)
 * 49.00% Sat Nov 12 11:14:42 2016 -0400 (commit 1da6237)
 * 48.11% Sat Nov 12 10:28:56 2016 -0400 (commit 7c6d091)
