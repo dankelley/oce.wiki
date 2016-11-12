@@ -2,6 +2,7 @@
 * [[CRAN releases]]
 * [[coding practices]]
 * [[code coverage]]
+* [[how to deprecate functions]]
 * [[documentation practices]]
 * [[developer checklist]]
 
