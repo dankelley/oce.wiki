@@ -7,7 +7,7 @@ From the users' point of view, `oce` uses the bioconductor system for removing f
         1. The token `[deprecated]` is placed at the end of the title.
         2. A warning is put at the start of the description.
         3. The `@family` token that relates this to other functions is removed, as are other links to the function. (This is so that new users won't see discover it as easily.)
-        4. a `@family` token about deprecation is inserted. This reads: `#' @family functions that will be removed soon`
+        4. a `@family` token about deprecation is inserted. This reads `#' @family functions that will be removed soon` (it must read *exactly* as shown, for the Roxygen parser to bind together the instances)
 
     2. A call to `.Deprecated()` is made at the start of the function.
     3. A note is added to the documentation item `oce-deprecated` (in `R/oce.R`). (This should include the date.)
