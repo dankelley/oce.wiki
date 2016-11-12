@@ -3,6 +3,7 @@ On 2016-11-06, I set up `oce` to get code-coverage tests. This was quite simple,
 
 Tests on codecov
 ----------------
+* 49.49% Sat Nov 12 11:36:33 2016 -0400 (commit a451332)
 * 49.00% Sat Nov 12 11:14:42 2016 -0400 (commit 1da6237)
 * 48.11% Sat Nov 12 10:28:56 2016 -0400 (commit 7c6d091)
 * 45.25% Fri Nov 11 13:54:40 2016 -0400 (commit cca2300)
