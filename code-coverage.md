@@ -5,7 +5,6 @@ In terms of developers' time, it does not make sense to strive for 100% coverage
 Tests on codecov
 ----------------
 
-Progress:
 * 45.25% cca2300 Fri Nov 11 13:54:40 2016 -0400
 
 Local tests
