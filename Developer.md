@@ -4,7 +4,7 @@
 * [[code coverage]]
 * [[how to deprecate functions]]
 * [[documentation practices]]
-* [[developer checklist]]
+
 
 
 
