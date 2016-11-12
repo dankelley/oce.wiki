@@ -4,6 +4,7 @@ On 2016-11-06, I set up `oce` to get code-coverage tests. This was quite simple,
 Tests on codecov
 ----------------
 
+* 48.11% 7c6d091 Sat Nov 12 10:28:56 2016 -0400
 * 45.25% cca2300 Fri Nov 11 13:54:40 2016 -0400
 
 Local tests
@@ -16,5 +17,4 @@ options(covr.flags=c(CFLAGS="--coverage", CXXFLAGS="--coverage", LDFLAGS="--cove
 package_coverage(quiet=FALSE,type="all")
 ```
 to run the tests. 
-
 
