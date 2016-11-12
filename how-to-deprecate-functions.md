@@ -10,6 +10,6 @@ From the users' point of view, `oce` uses the bioconductor system for removing f
         4. a `@family` token about deprecation is inserted. This reads: `#' @family functions that will be removed soon`
 
     2. A call to `.Deprecated()` is made at the start of the function.
-    3. A not is added to the documentation item `oce-deprecated` (in `R/oce.R`). (This should include the date.)
+    3. A note is added to the documentation item `oce-deprecated` (in `R/oce.R`). (This should include the date.)
 
 3. After the next CRAN release, the source code moves to the "defunct" status. The steps are similar to the above; see the code for examples.
