@@ -1,1 +1,1 @@
-* [[issue 1153]] -- problem with RDI `.pd0` file that was created with <<fill in details on the software and setting>>
+* [[issue 1153]] -- problem with RDI `.pd0` file that was created with RDI software
