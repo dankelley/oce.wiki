@@ -1,1 +1,1 @@
-Parent: [[developer]]
+Parent: [[notes on issue solutions]]
