@@ -37,3 +37,7 @@ Codes are used in `R/adp.rdi.R` near line 92 to determine whether the file is of
   codes[,1]= 7f 00 80 00 00 02 00 00 00 00 01 03 
   codes[,2]= 7f 00 00 70 32 70 01 03 02 04 70 70 
 ```
+
+## A clue
+
+I've been instrumenting the code (Clark -- none of this is being pushed to GH) and have seen that in the B file, the code "knows" that the file type is sentinelV at one spot, but then forgets that and thinks it's a workhorse. So we have a clue, finally.
