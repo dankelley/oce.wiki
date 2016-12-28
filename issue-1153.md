@@ -1,6 +1,6 @@
 # Problem with RDI .pd0 file that was created with RDI software
 
-**STATUS.** very much in-progress, as is Dan's local copy of the `develop` branch. Dan is working on the assumption that Clark will be out of contact until the second week of Jan.
+**STATUS.** very much in-progress. Work is being done on the `dk` branch, which quite possibly won't even build. Since Dan is doing this over a break, he will not be pushing to this branch more than once a day or so.
 
 **SUMMARY.** This page holds Dan's notes, as he works on these files for issue 1153 (https://github.com/dankelley/oce/issues/1153). The files are not public, and these notes may make no sense to anyone but Dan and Clark. I will write this as a diary, mainly.
 
