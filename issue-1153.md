@@ -1,6 +1,8 @@
-# Problem with RDI .pd0 file that was created with <fill in software name>
+# Problem with RDI .pd0 file that was created with RDI software
 
-This page holds Dan's notes, as he works on these files for issue 1153 (https://github.com/dankelley/oce/issues/1153). The files are not public, and these notes may make no sense to anyone but Dan and Clark. I will write this as a diary, mainly.
+**STATUS.** very much in-progress, as is Dan's local copy of the `develop` branch. Dan is working on the assumption that Clark will be out of contact until the second week of Jan.
+
+**SUMMARY.** This page holds Dan's notes, as he works on these files for issue 1153 (https://github.com/dankelley/oce/issues/1153). The files are not public, and these notes may make no sense to anyone but Dan and Clark. I will write this as a diary, mainly.
 
 ## dataOffset differences
 
