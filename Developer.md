@@ -4,6 +4,8 @@
 * [[code coverage]]
 * [[how to deprecate functions]]
 * [[documentation practices]]
+* [[notes on issue solutions]]
+
 
 
 
