@@ -1,3 +1,5 @@
+Parent: [[Developer]]
+
 * `master` is a stepping-stone to CRAN releases
 * `prerelease` does not exist yet, but Dan and Clark have toyed with the idea of this being the branch that users select as an intermediate between the stable (but dated) CRAN release and the `develop` branch.
 * `develop` is for developers and users who are able to deal with rapid changes in code that compiles but is not otherwise very stable
