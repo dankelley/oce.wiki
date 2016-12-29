@@ -1,3 +1,5 @@
+Parent: [[notes on issue solutions]]
+
 # Problem with RDI .pd0 file that was created with RDI software
 
 **STATUS.** very much in-progress. Work is being done on the `dk` branch, which quite possibly won't even build. Since Dan is doing this over a break, he will not be pushing to this branch more than once a day or so.
