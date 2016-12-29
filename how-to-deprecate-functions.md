@@ -1,3 +1,5 @@
+Parent: [[Developer]]
+
 From the users' point of view, `oce` uses the bioconductor system for removing functions. From the developers' point of view, the steps are as follows.
 
 1. The developers come to an agreement on whether to remove the function. This decision is not taken lightly, and it can take days to make a decision. The main arguments in favour of removing a function are that (a) it is deficient in a way that is troublesome to users and that would be difficult to rectify, (b) `oce` offers a superior alternative, (c) the function is "stale," not having been used by the developers or (as signalled by issue reports) by users and (d) the function does not match a design pattern that is favoured in `oce`. Of these, the last is the weakest argument, although it is always considered carefully, because it helps to maintain the usability of `oce`, generally.

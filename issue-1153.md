@@ -1,3 +1,5 @@
+Parent: [[notes on issue solutions]]
+
 # Problem with RDI .pd0 file that was created with RDI software
 
 **STATUS.** Possibly working -- requires reporter check on values, though.
@@ -44,5 +46,4 @@ I've been instrumenting the code (Clark -- none of this is being pushed to GH) a
 
 ## Possible solution
 
-The problem was in the identification of RDI type in `R/adp.rdi.R` near line 296. Previously, we were using the value of `FLDLength` to infer `instrumentSubtype`. But in this case, the value of `FLDLength` in the `A.pd0` file does not agree with that in the `B.pd0` file, so this method failed. But if the instrument is *already* known to be SentinelV (as determined by examination of the `codes` matrix, near `R/adp.rdi.R` line 96) then there is no need to make a guess based on `FLDLength`. I therefore altered the code near line 296, to check the value of `isSentinel` before examining `FLDLength`. I also put a shout-font comment block near line 296, so that if we have problems in the future, this is a spot to look at. (I suggest to Clark that we do this from now on. There are probably 4 to 6 spots in the overall oce code that have proven troublesome, and most have comments near them about a worry that the method will work. Therefore, I propose we set up a scheme for uniformly-formatted comment blocks, so we can jump to suspected problem spots quickly, without having to remember them.)
-
+The problem may have been in the identification of RDI type in `R/adp.rdi.R` near line 296. Previously, we were using the value of `FLDLength` to infer `instrumentSubtype`. But in this case, the value of `FLDLength` in the `A.pd0` file does not agree with that in the `B.pd0` file, so this method failed. But if the instrument is *already* known to be SentinelV (as determined by examination of the `codes` matrix, near `R/adp.rdi.R` line 96) then there is no need to make a guess based on `FLDLength`. I therefore altered the code near line 296, to check the value of `isSentinel` before examining `FLDLength`. I also put a shout-font comment block near line 296, so that if we have problems in the future, this is a spot to look at. (I suggest to Clark that we do this from now on. There are probably 4 to 6 spots in the overall oce code that have proven troublesome, and most have comments near them about a worry that the method will work. Therefore, I propose we set up a scheme for uniformly-formatted comment blocks, so we can jump to suspected problem spots quickly, without having to remember them.)
