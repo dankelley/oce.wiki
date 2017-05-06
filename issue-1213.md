@@ -1,6 +1,7 @@
 This will be fairly easy in cases where `endian="big"` was used ... and I suspect that some problems I had with interpreting bits in the past might have been in `endian="little"` cases. I'll take notes as I do the work here instead of in the issue report.
 
 # Overview
+As illustrated below, it's only in `adp.nortek.R` that we use `endian="little"`. I'll start by converting the other cases, because they will be more straightforward. I will take notes on individual files, to check that I don't break things.  (I sure do wish RDI supplied a test file for inclusion in the built-test suite.)
 
 ```git grep -n byteToBinary
 ```
