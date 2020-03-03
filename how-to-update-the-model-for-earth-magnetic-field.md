@@ -2,6 +2,8 @@ An international body with acrony IAGA produces formulae for the earth's magneti
 
 The formulae are provided in a standalone Fortran program (https://www.ngdc.noaa.gov/IAGA/vmod/igrf13.f) and this must manipulated to get it into a form that can be used by oce.  This wiki page outlines the procedure for that manipulation.
 
+In March 2020, I updated from IAGA version 12 to version 13.  This wiki page is an approximate record of my work.
+
 The steps are as follows.  But, before proceeding, the reader is cautioned that these instructions are for the *developers*, or for others who are comfortable programming in Fortran and are aware of its evolution over the past 60 years, for the code has remnants that go back to 1960s style of coding.
 
 1. In a unix shell:
@@ -23,7 +25,7 @@ The steps are as follows.  But, before proceeding, the reader is cautioned that 
     1. delete the main program, the DMDDEC subroutine, and the DDECDM subroutine.  Commit note: `"delete MAIN, DMDDEC and DDECDM"`.
     2. notice that in line 58 and many lines thereafter, there is a comment at the end. On line 58, it is ` 1900` (space, then the number). This is following an old Fortran convention that any characters appearing in columns 73 to 80 is ignored. When R tries to compile the code, a warning will be issued for every one of these lines. Since the CRAN team does not approve of warnings, these lines should all be edited.  Do *not* remove material in column 72, because that will entirely break the fortran code. Be careful, since you are editing about 500 lines, and doing this without a decent programming editor is a recipe for errors.  Commit note: `"remove column 73-80 comments"`.
 
-5. At this stage, the code should compile without errors, but it is likely to have lots of warnings, e.g.
+5. At this stage, the code should compile without errors, but it is likely to have lots of warnings, e.g. the following. You ought to check that you get *only* these warnings, because if more crop up, that will mean some more thought will be required.
 ```
 igrf13.f:670:72:
 
