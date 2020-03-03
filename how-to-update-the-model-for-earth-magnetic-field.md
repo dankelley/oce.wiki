@@ -52,7 +52,7 @@ igrf13.f:631:0:
 Warning: 'fn' may be used uninitialized in this function [-Wmaybe-uninitialized]
 ```
 Since we want oce to build *without* warnings, these must be addressed.  It's a bit pointless to explain the details of how to fix these (it's a Fortran lesson) so I'll just give the diff, which will tell what I did:
-```
+```diff
 diff --git a/src/igrf13.f b/src/igrf13.f
 index fd31699c..d227a008 100644
 --- a/src/igrf13.f
