@@ -3,8 +3,8 @@ The formulae for the earth's magnetic field are provided by links at https://www
 The steps for incorporating this into oce are as follows (a knowledge of git is assumed, since this is a developer page).
 
 1. In a unix shell:
-  1. `git checkout develop       # switch to develop branch`
-  2. `git pull                   # get the latest updates`
+    1. `git checkout develop       # switch to develop branch`
+    2. `git pull                   # get the latest updates`
   3. `git checkout magneticField # switch branch`
   4. `git pull                   # get updates
   5. `git merge --no-ff develop  # now we have the "develop" updates and are ready to code`
