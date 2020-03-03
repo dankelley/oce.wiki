@@ -51,7 +51,65 @@ igrf13.f:631:0:
       | 
 Warning: 'fn' may be used uninitialized in this function [-Wmaybe-uninitialized]
 ```
-Since we want oce to build *without* warnings, these must be addressed.  
+Since we want oce to build *without* warnings, these must be addressed.  It's a bit pointless to explain the details of how to fix these (it's a Fortran lesson) so I'll just give the diff, which will tell what I did:
+```
+diff --git a/src/igrf13.f b/src/igrf13.f
+index fd31699c..d227a008 100644
+--- a/src/igrf13.f
++++ b/src/igrf13.f
+@@ -536,6 +536,15 @@ c
+       x     = 0.0
+       y     = 0.0
+       z     = 0.0
++c *** oce: give several fn, three and gn initial values, to prevent
++c *** oce: warnings issued during compilation by R. (It seems likely
++c *** oce: that the original code was either using knowledge that
++c *** oce: things would always be assigned, or was using the
++c *** oce: zero-initialization property of fortran.)
++      fn = 0.0
++      three = 0.0
++      gn = 0.0
++
+       if (date.lt.1900.0.or.date.gt.2030.0) go to 11
+       if (date.gt.2025.0) write (6,960) date
+   960 format (/' This version of the IGRF is intended for use up',
+@@ -543,7 +552,7 @@ c
+      2        ' but may be of reduced accuracy'/)
+       if (date.ge.2020.0) go to 1
+       t     = 0.2*(date - 1900.0)                                             
+-      ll    = t
++      ll    = int(t)
+       one   = ll
+       t     = t - one
+ c
+@@ -557,7 +566,7 @@ c
+       else
+        nmx   = 13
+        nc    = nmx*(nmx+2)
+-       ll    = 0.2*(date - 1995.0)
++       ll    = int(0.2*(date - 1995.0))
+ c
+ c     19 is the number of SH models that extend to degree 10
+ c
+@@ -623,7 +632,7 @@ c
+       p(3)  = st
+       q(1)  = 0.0
+       q(3)  =  ct
+-      do 10 k=2,kmx                                                       
++      do k=2,kmx                                                       
+        if (n.ge.m) go to 4
+        m     = 0
+        n     = n + 1
+@@ -668,6 +677,7 @@ c
+        z     = z - (fn + 1.0)*one*p(k)
+        l     = l + 1
+    10 m     = m + 1
++       end do
+ c
+ c     conversion to coordinate system specified by itype
+ c
+```
+
 
 
 
