@@ -51,7 +51,8 @@ igrf13.f:631:0:
       | 
 Warning: 'fn' may be used uninitialized in this function [-Wmaybe-uninitialized]
 ```
-Since we want oce to build *without* warnings, these must be addressed.  It's a bit pointless to explain the details of how to fix these (it's a Fortran lesson) so I'll just give the diff, which will tell what I did:
+
+6. Since we want oce to build *without* warnings, these must be addressed.  It's a bit pointless to explain the details of how to fix these (it's a Fortran lesson) so I'll just give the diff, which will tell what I did:
 ```diff
 diff --git a/src/igrf13.f b/src/igrf13.f
 index fd31699c..d227a008 100644
@@ -109,7 +110,7 @@ index fd31699c..d227a008 100644
  c     conversion to coordinate system specified by itype
  c
 ```
-6. Now, we must remove all code that writes messages to the terminal output. There is a way to do that in C, so I suspect there is a way also in Fortran, but I cannot be bothered to look that up, and instead I will just comment all those lines out.  (I am commenting them out instead of deleting them because if bugs arise, we might want to reinvigorate these lines.)
+We must remove all code that writes messages to the terminal output. There is a way to do that in C, so I suspect there is a way also in Fortran, but I cannot be bothered to look that up, and instead I will just comment all those lines out.  (I am commenting them out instead of deleting them because if bugs arise, we might want to reinvigorate these lines.)
 Commit note: `" remove fortran warnings, comment-out write()"`
 7. Now, it should build without warnings.  If not, you're on your own, maties, but please let me know what you've tried
 8. If things are compiling without warnings, edit `src/magdec.f` to handle the new function. Doing that should be obvious to someone familiar with fortran.  Commit note: `"let fortran see new igrf13.f code"`)
