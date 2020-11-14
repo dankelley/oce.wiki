@@ -1,12 +1,13 @@
----
-title: "Configuring a Linux Mint 20 system to be able to build oce from source"
-author: Clark Richards
-date: 2020-11-14
----
+# Configuring a Linux Mint 20 system to be able to build oce from source
+
+Clark Richards
+2020-11-14
+
+The purpose of this document is to outline the steps required to configure a "clean" Linux Mint 20 system (equivalent to Ubuntu 20.04) to be able to build and use the [R `oce` package](https://CRAN.R-project.org/package=oce).
 
 ## Install the latest version of R (4.0.3 as of 2020-11-14)
 
-From [here](https://linuxize.com/post/how-to-install-r-on-ubuntu-20-04/)
+From [here](https://linuxize.com/post/how-to-install-r-on-ubuntu-20-04/):
 
 1. Install the dependencies necessary to add a new repository over HTTPS:
 ```
@@ -19,6 +20,7 @@ sudo add-apt-repository 'deb https://cloud.r-project.org/bin/linux/ubuntu focal-
 ```
 3. Install R by typing:
 ```
+sudo apt update
 sudo apt install r-base
 ```
 4. Check the R version:
@@ -38,7 +40,7 @@ For more information about these matters see
 https://www.gnu.org/licenses/.
 ```
 
-## Install system packages required for building dependencies
+## Install oce and the system packages required for building dependencies
 
 The normal way to install a package at this point is to type:
 ```
@@ -58,7 +60,7 @@ To install oce from CRAN at this point, type:
 ```
 install.packages('oce')
 ```
-at the prompt. This will install oce with all the "Depends" packages (including their required dependencies):
+at the R prompt. This will install oce with all the "Depends" packages (including their required dependencies):
 ```
 > install.packages('oce')
 Installing package into ‘/usr/local/lib/R/site-library’
@@ -71,18 +73,38 @@ Would you like to create a personal library
 to install packages into? (yes/No/cancel) yes
 also installing the dependencies ‘utf8’, ‘backports’, ‘prettyunits’, ‘pillar’, ‘pkgconfig’, ‘vctrs’, ‘assertthat’, ‘glue’, ‘fansi’, ‘rprojroot’, ‘pkgbuild’, ‘rstudioapi’, ‘diffobj’, ‘rematch2’, ‘tibble’, ‘brio’, ‘callr’, ‘cli’, ‘crayon’, ‘desc’, ‘digest’, ‘ellipsis’, ‘evaluate’, ‘jsonlite’, ‘lifecycle’, ‘magrittr’, ‘pkgload’, ‘praise’, ‘processx’, ‘ps’, ‘R6’, ‘rlang’, ‘waldo’, ‘withr’, ‘gsw’, ‘testthat’, ‘Rcpp’
 ```
-Many of those dependencies are are due to the `testthat` package.
+(Many of those dependencies are are due to the `testthat` package, I believe).
 
 In order to install oce with full capabilities, we need to install all the "Suggests" packages, many of which require system libraries. These requirements show up in their DESCRIPTION file, e.g. for the `sf` package you can see:
 ```
 SystemRequirements:	C++11, GDAL (>= 2.0.1), GEOS (>= 3.4.0), PROJ (>= 4.8.0)
 ```
 
-Required system libraries for "Suggests" packages:
-* 
+## Required system libraries for "Suggests" packages:
 
+To install all the "Suggests" packages to be able to use every aspect of the oce package, a number of system libraries are required.
 
-# Installing the development version of oce, from Github
+### Add the ubuntugis-unstable repository
+
+Because of recent changes and developments in various "GIS"-related packages, I recommend adding the `ubuntugis-unstable` package repository to make sure that you have the most recent versions available (the "stable" versions that are installed in the regular repos are typically a few years behind).
+
+```
+sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable
+sudo apt-get update
+```
+
+See https://launchpad.net/~ubuntugis/+archive/ubuntu/ubuntugis-unstable
+
+Once that is done, the required system libraries are:
+* `libnetcdf-dev`
+* `libgeos-dev`
+* `libgdal-dev`
+* `libudunits2-dev`
+* `libxml2-dev`
+
+The above system libraries can be installed with e.g. `$ sudo apt install libnetcdf-dev`.
+
+## Installing the development version of oce, from Github
 
 To install the bleeding edge version of oce, from the [Github development site](https://github.com/dankelley/oce/), there are a few options. 
 
