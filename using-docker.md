@@ -49,11 +49,12 @@ but there could be a dozen more.  I need to figure out how to make my own docker
 ```
 opt/R-devel/bin/R
 ```
-to launch R.  You might want to do
+to launch R. The normal course of events would be to work interactively, but at some point you will want to do the following.
 ```
-opt/R-devel/bin/R CMD build oce
+/opt/R-devel/bin/R CMD build oce
+/opt/R-devel/bin/R CMD check oce_1.7-3.tar.gz
+/opt/R-devel/bin/R CMD INSTALL oce_1.7-3.tar.gz
 ```
-for example.
 
 
 
