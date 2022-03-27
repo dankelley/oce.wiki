@@ -11,7 +11,7 @@ docker images
 ```
 docker run -it --rm rhub/debian-clang-devel
 ```
-and you will be in a linux session.
+and you will be in a linux session.  **NOTE:** the `--rm` will remove whatever you do in the session.  I don't know why the heck I just did that, but I need to stay in this session until I'm done debugging oce, because otherwise I'll need to reinstall quite a few system libraries using `apt` and quite a few R packages.  Sheesh.
 5. Install git with
 ```
 apt install git-core
