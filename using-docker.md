@@ -12,6 +12,7 @@ docker images
 docker run -it --rm rhub/debian-clang-devel
 ```
 and you will be in a linux session.  **NOTE:** the `--rm` will remove whatever you do in the session.  I don't know why the heck I just did that, but I need to stay in this session until I'm done debugging oce, because otherwise I'll need to reinstall quite a few system libraries using `apt` and quite a few R packages.  Sheesh.
+
 5. Install git with
 ```
 apt install git-core
@@ -21,6 +22,7 @@ apt install git-core
 git clone https://github.com/dankelley/oce.git
 ```
 (note that you can use `git clone git@ETC` if you have local keys set up).  Doing that would let you push changes.
+
 7. Now ... build it
 ```
 opt/R-devel/bin/R CMD build oce
@@ -41,6 +43,7 @@ install.packages(c('akima', 'automap', 'knitr', 'lubridate',
     'testthat', 'tiff', 'XML'))
 ```
 but there could be a dozen more.  I need to figure out how to make my own docker container, in which I do that stuff.
+
 8. Now you may use
 ```
 opt/R-devel/bin/R
