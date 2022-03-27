@@ -22,15 +22,19 @@ git clone https://github.com/dankelley/oce.git
 ```
 (note that you can use `git clone git@ETC` if you have local keys set up).  Doing that would let you push changes.
 7. Now ... build it
-8. Run R with
+```
+opt/R-devel/bin/R CMD build oce
+```
+but note that you'll need to install other packages first.  (FIXME: does the `--rm` means we need to redo this in each session?)
+8. Now you may use
 ```
 opt/R-devel/bin/R
 ```
-to launch an R CLI.  You might want to do
+to launch R.  You might want to do
 ```
-remotes::install_github("dankelley/oce", ref="develop")
+opt/R-devel/bin/R CMD build oce
 ```
-although that's a slow approach, requiring rebuilding.  Better, I think, to clone the oce git repo.
+for example.
 
 
 
