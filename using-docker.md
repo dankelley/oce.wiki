@@ -18,7 +18,9 @@ apt install git-core
 ```
 6. Clone oce with
 ```
-git clone git@github.com:dankelley/oce.git
+#git clone git@github.com:dankelley/oce.git
+git clone https://github.com/dankelley/oce.git
+```
 7. Now ... build it
 8. Run R with
 ```
