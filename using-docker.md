@@ -11,11 +11,15 @@ docker images
 ```
 docker run -it --rm rhub/debian-clang-devel
 ```
-and you will be in an R session.  Then you can do e.g.
+and you will be in a linux session.  Then you can do
+```
+opt/R-devel/bin/R
+```
+to launch an R CLI.  You might want to do
 ```
 remotes::install_github("dankelley/oce", ref="develop")
 ```
-although that's a slow approach.  Perhaps better to find how to clone the source and do a build from the CLI within linux.
+although that's a slow approach, requiring rebuilding.  Better, I think, to clone the oce git repo.
 
 
 
