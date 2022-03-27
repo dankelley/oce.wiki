@@ -25,7 +25,18 @@ git clone https://github.com/dankelley/oce.git
 ```
 opt/R-devel/bin/R CMD build oce
 ```
-but note that you'll need to install other packages first.  (FIXME: does the `--rm` means we need to redo this in each session?)
+but note that you'll need to install other packages first.  (FIXME: does the `--rm` means we need to redo this in each session?) Here are some things I had to do at the system level
+```
+apt install git-core
+apt install libssl-dev
+apt install libudunits2-dev
+apt install libgdal-dev
+```
+and at the R level, I had to install lots of things; off the top of my head,
+```
+install.packages(c("s2","sf","knitr","rmarkdown")
+```
+but there could be a dozen more.  I need to figure out how to make my own docker container, in which I do that stuff.
 8. Now you may use
 ```
 opt/R-devel/bin/R
