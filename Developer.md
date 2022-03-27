@@ -1,4 +1,5 @@
 * [[branches]]
+* [[using docker]]
 * [[CRAN releases]]
 * [[coding practices]]
 * [[code coverage]]
