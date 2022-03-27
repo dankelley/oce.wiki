@@ -8,6 +8,7 @@
 * [[documentation practices]]
 * [[broken links]] in documentation
 * [[notes on issue solutions]]
+* [[remote checks]]
 
 
 
