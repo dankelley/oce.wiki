@@ -33,6 +33,7 @@ apt install git-core
 apt install libssl-dev
 apt install libudunits2-dev
 apt install libgdal-dev
+apt install vim
 ```
 and at the R level, I had to install lots of things, at least the following (but likely many more that I've forgotten ... I'll add to this list if I recall them).
 ```
