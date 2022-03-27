@@ -35,6 +35,9 @@ apt install libgdal-dev
 and at the R level, I had to install lots of things; off the top of my head,
 ```
 install.packages(c("s2","sf","knitr","rmarkdown")
+install.packages(c('akima', 'automap', 'lubridate', 'marmap', 'ncdf4', 'ocedata',
+  'raster', 'rgeos', 'RSQLite', 'R.utils', 'sp', 'testthat', 'tiff',
+  'XML')
 ```
 but there could be a dozen more.  I need to figure out how to make my own docker container, in which I do that stuff.
 8. Now you may use
