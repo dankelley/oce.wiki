@@ -32,12 +32,13 @@ apt install libssl-dev
 apt install libudunits2-dev
 apt install libgdal-dev
 ```
-and at the R level, I had to install lots of things; off the top of my head,
+and at the R level, I had to install lots of things, at least the following (but likely many more that I've forgotten ... I'll add to this list if I recall them).
 ```
-install.packages(c("s2","sf","knitr","rmarkdown")
-install.packages(c('akima', 'automap', 'lubridate', 'marmap', 'ncdf4', 'ocedata',
-  'raster', 'rgeos', 'RSQLite', 'R.utils', 'sp', 'testthat', 'tiff',
-  'XML'))
+install.packages(c('akima', 'automap', 'knitr', 'lubridate',
+    'marmap', 'ncdf4', 'ocedata',
+    'raster', 'rgeos', 'rmarkdown', 'RSQLite', 'R.utils',
+    's2', 'sf', 'sp',
+    'testthat', 'tiff', 'XML'))
 ```
 but there could be a dozen more.  I need to figure out how to make my own docker container, in which I do that stuff.
 8. Now you may use
