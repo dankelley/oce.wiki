@@ -9,7 +9,7 @@ docker images
 ```
 4. Run the image, with
 ```
-docker run-it --rm rhub/debian-clang-devel
+docker run -it --rm rhub/debian-clang-devel
 ```
 and you will be in an R session.  Then you can do e.g.
 ```
