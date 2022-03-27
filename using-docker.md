@@ -11,7 +11,16 @@ docker images
 ```
 docker run -it --rm rhub/debian-clang-devel
 ```
-and you will be in a linux session.  Then you can do
+and you will be in a linux session.
+5. Install git with
+```
+apt install git-core
+```
+6. Clone oce with
+```
+git clone git@github.com:dankelley/oce.git
+7. Now ... build it
+8. Run R with
 ```
 opt/R-devel/bin/R
 ```
