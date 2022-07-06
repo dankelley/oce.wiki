@@ -2,6 +2,8 @@ Parent: [[Developer]]
 
 This page outlines procedures for a CRAN release.
 
+Releases are made from the `main` branch.
+
 As a matter of policy, CRAN releases cannot be made in rapid succession.  Two or three releases a year seems to be an upper limit, but oce has traditionally tried for a slower pace, except when the timetable is dictated by changes in other packages or in R itself.  Since about the year 2020, it seems that most releases have been in response to changes in R that break the building process.
 
 But the CRAN policies are not the only reason that oce takes a conservative approach to releases. Another benefit is that it lets users focus on their own work, without spending time rewriting their code to keep up with changes to the package.  After all, users who want to try out new features can always install from github.
@@ -23,4 +25,8 @@ After the developers (and bug-reporters who are involved in the development) are
 git tag -a v1.7-8cran -m "v1.7-8 CRAN"
 git push --tags
 ```
+
+6. Merge `main` into `develop`.
+
+7. In `develop`, bump the version number in `NEWS.md` and `DESCRIPTION`, and work in `develop` for a few weeks or months, until the next CRAN release.
 
