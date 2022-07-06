@@ -20,7 +20,7 @@ After the developers (and bug-reporters who are involved in the development) are
 
 5. Once it's on CRAN, tag the release by doing e.g. as follows (with the proper version number, of course).
 ```
-git tag -a v1.7-8 -m "v1.7-8 CRAN"
+git tag -a v1.7-8cran -m "v1.7-8 CRAN"
 git push --tags
 ```
 
