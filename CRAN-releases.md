@@ -28,5 +28,5 @@ git push --tags
 
 6. Merge `main` into `develop`.
 
-7. In `develop`, bump the version number in `NEWS.md` and `DESCRIPTION`, and work in `develop` for a few weeks or months, until the next CRAN release.
+7. In `develop`, bump the version number in `NEWS.md` and `DESCRIPTION`, and work in `develop` for a few weeks or months, until the next CRAN release.  It makes sense to carry out many of the actions listed above from time to time.  Don't wait for a release to catch spelling errors, broken URLs, or a failing test suite; think of these things as preventative measures, like flossing your teeth.
 
