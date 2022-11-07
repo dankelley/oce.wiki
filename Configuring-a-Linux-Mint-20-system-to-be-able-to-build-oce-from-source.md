@@ -3,7 +3,7 @@
 Clark Richards
 2020-11-14 (updated 2022-11-06)
 
-The purpose of this document is to outline the steps required to configure a "clean" Linux Mint 20 system (equivalent to Ubuntu 20.04) to be able to build and use the [R `oce` package](https://CRAN.R-project.org/package=oce).
+The purpose of this document is to outline the steps required to configure a "clean" Linux Mint 20 system (equivalent to Ubuntu 20.04) to be able to build and use the [R `oce` package](https://CRAN.R-project.org/package=oce). These instructions have been tested on both a native Ubuntu 20.04 install (2020-11-14) and on a Windows 10 WSL (windows subsystem for linux) installation (2022-11-06).
 
 ## Install the latest version of R (4.2.2 as of 2022-11-06)
 
