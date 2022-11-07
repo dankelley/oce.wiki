@@ -102,7 +102,11 @@ Once that is done, the required system libraries are:
 * `libudunits2-dev`
 * `libxml2-dev`
 
-The above system libraries can be installed with e.g. `$ sudo apt install libnetcdf-dev`.
+The above system libraries can be installed with e.g. `$ sudo apt install libnetcdf-dev`. To install them all at once, do:
+
+```
+$ sudo apt install libnetcdf-dev libgeos-dev libgdal-dev libudunits2-dev libxml2-dev
+```
 
 ## Installing the development version of oce, from Github
 
