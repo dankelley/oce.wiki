@@ -28,7 +28,7 @@ sudo apt install -y r-base r-base-core r-recommended r-base-dev
 sudo apt install libnetcdf-dev libgeos-dev libgdal-dev libudunits2-dev libxml2-dev
 ```
 
-4. Open R, and run:
+4. Open R (by running `R` at a system prompt), and run:
 ```
 install.packages("oce", dependencies=TRUE)
 ```
