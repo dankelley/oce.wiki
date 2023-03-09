@@ -1,4 +1,6 @@
 Contributors are asked to adhere to the following code conventions.
+
+* Make your code look similar to the code in the file you're editing.
 * Avoid long lines (say over 120 characters).
 * Avoid using `<<-` unless there is no practical alternative.
 * Do not define variables you don't use.
@@ -12,7 +14,7 @@ Contributors are asked to adhere to the following code conventions.
 * Indent with spaces, not tabs.
 * Indent in increments of 4 spaces.
 * Put the opening brace of `if` and `for` blocks on the same line as the keyword.
-* Use your own judgement on whether to use braces for single-statement blocks.
+* Use your own judgement on whether to use braces for single-statement blocks.  If either the true or false branch is embraced, embrace both branches.
 * Do not put spaces before and after equals signs in function calls, e.g. write `fcn(x=1, y=2)`.
 * Put a space after a comma, as in the previous illustration, and in e.g. `x[i, j]`.
 * If you are documenting an argument that is listed in a template found in `man-roxygen`, try to ensure that your meaning is the same, and use the template rather than writing new text.
