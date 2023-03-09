@@ -1,3 +1,4 @@
+* [[code formatting convention]]
 * [[branches]]
 * [[creating pull requests]]
 * [[using docker]]
