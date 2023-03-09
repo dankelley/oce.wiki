@@ -1,6 +1,8 @@
 Contributors are asked to adhere to the following code conventions.
 
 * Make your code look similar to the code in the file you're editing.
+* Do not end lines with space characters.
+* Do not end files with blank lines.
 * Avoid long lines (say over 120 characters).
 * Avoid using `<<-` unless there is no practical alternative.
 * Do not define variables you don't use.
