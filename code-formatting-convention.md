@@ -1,4 +1,8 @@
 Contributors are asked to adhere to the following code conventions.
+* Avoid long lines (say over 120 characters).
+* Do not define variables you don't use.
+* Do not call variables `T` or `F`.
+* Name parameters in function calls, i.e. do not rely on parameter position.
 * Define variables in `camelCase`, not `snakeCase`.
 * Use base graphics, not `ggplot()`.
 * Use base functions, not tidy functions.
