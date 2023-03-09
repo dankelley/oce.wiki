@@ -1,5 +1,6 @@
 Contributors are asked to adhere to the following code conventions.
 * Avoid long lines (say over 120 characters).
+* Avoid using `<<-` unless there is no practical alternative.
 * Do not define variables you don't use.
 * Do not call variables `T` or `F`.
 * Name parameters in function calls, i.e. do not rely on parameter position.
