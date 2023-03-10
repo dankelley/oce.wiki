@@ -1,4 +1,4 @@
-Contributors are asked to adhere to the formatting conventions used in the existing code. Doing so makes it easier for others to get the gist of the code at a glance, and to find elements by using grep, etc.
+Contributors are asked to adhere to the formatting conventions used in the existing code. Doing so makes it easier for others to get the gist of the code at a glance, and to find elements by using grep, etc.  If you use the (excellent) https://github.com/jalvesaq/Nvim-R package for the vim or neovim editor, set both `r_indent_align_args` and `r_indent_ess_comments` to zero, set both `shiftwidth` and `softtabstop` to 4, and set `expandtab` on.
 
 * Do not rename existing functions and variables to match your own taste.
 * Write names in `camelCase`, not `snake_case`.
