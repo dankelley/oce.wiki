@@ -8,7 +8,7 @@ Contributors are asked to adhere to the following code conventions.  But, before
 * Do not define variables you don't use.
 * Do not call variables `T` or `F`.
 * Name parameters in function calls, i.e. do not rely on parameter position.
-* Define variables in `camelCase`, not `snakeCase`.
+* Write names in `camelCase`, not `snake_case`.
 * Use base graphics, not `ggplot()`.
 * Use base functions, not tidy functions.
 * Do not use magrittr pipes or other operations.
