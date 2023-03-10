@@ -1,4 +1,4 @@
-Contributors are asked to adhere to the following code conventions.  But, before showing the long list, here's the simple rule: make your code look like the rest of the code, especially the code in whichever file you are editing.
+Contributors are asked to adhere to the formatting conventions used in the existing code. Doing so makes it easier for others to get the gist of the code at a glance, and to find elements by using grep, etc.
 
 * Make your code look similar to the code in the file you're editing.
 * Do not end lines with space characters.
