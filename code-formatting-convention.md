@@ -1,5 +1,12 @@
 Contributors are asked to adhere to the formatting conventions used in the existing code. Doing so makes it easier for others to get the gist of the code at a glance, and to find elements by using grep, etc.  If you use the (excellent) https://github.com/jalvesaq/Nvim-R package for the vim editor, set both `r_indent_align_args` and `r_indent_ess_comments` to zero, set both `shiftwidth` and `softtabstop` to 4, and set `expandtab` on.  (If you use neovim, turn lsp formatting off, using Nvim-R formatting instead.)
 
+# Roxygen2 (documentation)
+
+* Use Title Case for function titles, e.g. `Plot a TS Diagram`, except that lower-case is to be used for class names, e.d. `Sample ctd Data`.
+* Make sure that examples work, and that they do not use data that is external to the package.
+
+# R code
+
 * Do not rename existing functions and variables to match your own taste.
 * Write names in `camelCase`, not `snake_case`.
 * When creating new functions and variables, follow the style of the existing code, in terms of letter case, noun-verb or verb-nown constructs, level of brevity, etc.
