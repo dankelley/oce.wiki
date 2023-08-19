@@ -2,8 +2,8 @@ Contributors are asked to adhere to the formatting conventions used in the exist
 
 # Roxygen2 (documentation)
 
-* Use Title Case for function titles, e.g. `Plot a TS Diagram`, except that lower-case is to be used for class names, e.d. `Sample ctd Data`.
-* Make sure that examples work, and that they do not use data that is external to the package.
+1. Use Title Case for function titles, e.g. `Plot a TS Diagram`, except that lower-case is to be used for class names, e.d. `Sample ctd Data`.
+2. Make sure that examples work, and that they do not use data that is external to the package.
 
 # R code
 
