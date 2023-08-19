@@ -11,7 +11,7 @@ files in the `man` directory, because your changes will be lost the next time th
 #' Plot a TS Diagram
 #' Sample ctd Data
 ```
-2. Make sure that examples work, and that they do not use data that is external to the package.
+2. Make sure that examples work, and that they do not use data that is external to the package.  CRAN policy discourages large packages, so please do not add datasets without consulting the developers.  The developers have a rule: if a new file is to be added that is N bytes long, then try to shorten another file by N bytes.
 3. For built-in datasets, use titles like
 ```
 #' Sample ctd Data
