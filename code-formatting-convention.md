@@ -4,6 +4,8 @@ Contributors are asked to adhere to the formatting conventions used in the exist
 
 1. Use Title Case for function titles, e.g. `Plot a TS Diagram`, except that lower-case is to be used for class names, e.d. `Sample ctd Data`.
 2. Make sure that examples work, and that they do not use data that is external to the package.
+3. For built-in datasets, use a title like `Sample x Data` for an object of class `x`.
+4. For built-in data files, use a title like `Sample x File`.
 
 # R code
 
