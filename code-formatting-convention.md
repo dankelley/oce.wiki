@@ -19,11 +19,10 @@ Contributors are asked to adhere to the formatting conventions used in the exist
 * Name parameters in function calls, i.e. do not rely on parameter position.
 * Use base graphics, not `ggplot()`.
 * Use base functions, not tidy functions.
-* Do not use magrittr pipes or other operations.
-* Do not use `|>` pipes until January 2024, because some users might still have years-old versions of R.
+* Do not use magrittr pipes; use `|>` instead, because it is built in to R.
 * Indent with spaces, not tabs.
 * Indent in increments of 4 spaces.
-* Put the opening brace of `if` and `for` blocks on the same line as the keyword.
+* Put the opening brace of `if` and `for` blocks on the same line as the keyword, but on a new line for a function.
 * Use your judgement in deciding whether to use braces for single-statement blocks. Clarity is the goal. If either the true or false branch is embraced, embrace both branches.  Favour braces for nested blocks, because otherwise users have to count un-indents to understand program flow (AKA the python problem).
 * Do not put spaces before and after equals signs in function calls, e.g. write `fcn(x=1, y=2)`.
 * Always put a space after a comma, as in the previous illustration and in e.g. `x[i, j]`.
