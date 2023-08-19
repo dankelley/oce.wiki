@@ -1,11 +1,26 @@
 Contributors are asked to adhere to the formatting conventions used in the existing code. Doing so makes it easier for others to get the gist of the code at a glance, and to find elements by using grep, etc.  If you use the (excellent) https://github.com/jalvesaq/Nvim-R package for the vim editor, set both `r_indent_align_args` and `r_indent_ess_comments` to zero, set both `shiftwidth` and `softtabstop` to 4, and set `expandtab` on.  (If you use neovim, turn lsp formatting off, using Nvim-R formatting instead.)
 
-# Roxygen2 (documentation)
+# Documentation
 
-1. Use Title Case for function titles, e.g. `Plot a TS Diagram`, except that lower-case is to be used for class names, e.d. `Sample ctd Data`.
+All documentation is created using Roxygen2, based on the R source files in the `R` directory (and also the Rmd files in the `vignette` directory).  Do *not* edit the
+files in the `man` directory, because your changes will be lost the next time the documentation is built.
+
+
+1. Use Title Case for function titles, except for class names (like `ctd`), e.g.
+```
+#' Plot a TS Diagram
+#' Sample ctd Data
+```
 2. Make sure that examples work, and that they do not use data that is external to the package.
-3. For built-in datasets, use a title like `Sample x Data` for an object of class `x`.
-4. For built-in data files, use a title like `Sample x File`.
+3. For built-in datasets, use titles like
+```
+#' Sample ctd Data
+```
+4. For built-in data files, use titles like
+```
+#' Sample ctd File
+```
+5. Refer to functions with the `[otherFunction()]` syntax, which will switch the font and also create a link to the function that is referred to.
 
 # R code
 
@@ -48,3 +63,19 @@ fcn <- function(arg)
 ...
 }
 ```
+
+# Fortran, C and C++ code
+
+Follow the formatting used in the code you find in the `src` directory.  But, unless you are *very* well-versed in these languages, and how to hook them up with the R system, please do not try editing any of this code.
+
+# Other files
+
+Please do not edit `DESCRIPTION`, `NAMESPACE` or any other low-level files unless you are *very* sure what you are doing.  Minor changes can break things badely.
+
+# Always, always, always
+
+Be sure to build, install, test and check.  RStudio has tools to do this.  And be sure that you have not modified the `oce.Rproj` file, because it has settings that are helpful, e.g. it will recreate the documentation on every build/install.
+
+# Postscript
+
+Does it sound like you are being advised not to try editing anything in oce?  Well, not really. If you have over a year of R experience, and have built packages, then you can likely edit the R code without breaking things too badly.  And altering documentation should be within the scope of any user who is willing to write carefully, and to follow the existing format and writing style closely.
