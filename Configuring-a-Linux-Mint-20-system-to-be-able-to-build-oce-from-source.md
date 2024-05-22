@@ -1,9 +1,9 @@
-# Configuring a Linux Mint 20 system to be able to build oce from source
+# Configuring a Linux Mint 20/22 system to be able to build oce from source
 
 Clark Richards
-2020-11-14 (updated 2022-11-06)
+2020-11-14 (updated 2022-11-06 and 2024-05-22)
 
-The purpose of this document is to outline the steps required to configure a "clean" Linux Mint 20 system (equivalent to Ubuntu 20.04) to be able to build and use the [R `oce` package](https://CRAN.R-project.org/package=oce). These instructions have been tested on both a native Ubuntu 20.04 install (2020-11-14) and on a Windows 10 WSL (windows subsystem for linux) installation (2022-11-06).
+The purpose of this document is to outline the steps required to configure a "clean" Linux Mint 20 system (equivalent to Ubuntu 20.04) to be able to build and use the [R `oce` package](https://CRAN.R-project.org/package=oce). These instructions have been tested on both a native Ubuntu 20.04 install (2020-11-14) and on a Windows 10 WSL (windows subsystem for linux) installation (2022-11-06), as well as on a native Linux Mint 21 (Ubuntu 22.04, on 2024-05-22, where it may be necessary to install the g++ system compiler tools).
 
 ## Install the latest version of R (4.2.2 as of 2022-11-06)
 
@@ -106,6 +106,14 @@ The above system libraries can be installed with e.g. `$ sudo apt install libnet
 
 ```
 $ sudo apt install libnetcdf-dev libgeos-dev libgdal-dev libudunits2-dev libxml2-dev
+```
+
+### Update 2024-05-22
+
+It may be necessary to install the g++ compiler tools, which can be done with:
+
+```
+sudo apt update && sudo apt install build-essential
 ```
 
 ## Installing the development version of oce, from Github
