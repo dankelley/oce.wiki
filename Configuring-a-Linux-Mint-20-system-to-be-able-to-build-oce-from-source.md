@@ -109,7 +109,7 @@ Once that is done, the required system libraries are:
 The above system libraries can be installed with e.g. `$ sudo apt install libnetcdf-dev`. To install them all at once, do:
 
 ```
-$ sudo apt install libnetcdf-dev libgeos-dev libgdal-dev libudunits2-dev libxml2-dev
+sudo apt install libnetcdf-dev libgeos-dev libgdal-dev libudunits2-dev libxml2-dev
 ```
 
 ### Update 2024-05-22
@@ -126,7 +126,7 @@ To install the bleeding edge version of oce, from the [Github development site](
 
 1. It can be done manually by downloading the source (directly or with git), and building from the command line with:
 ```
-$ R CMD build oce && R CMD INSTALL oce_1.3.0.tar.gz
+R CMD build oce && R CMD INSTALL oce_1.3.0.tar.gz
 ```
 
 2. Alternatively, you can use the `remotes` package from within R:
